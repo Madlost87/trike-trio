@@ -1,0 +1,6 @@
+# Copie di sicurezza di Blender, render di prova e cache di Python
+*.blend[0-9]*
+*.blend@
+bozza*.png
+__pycache__/
+*.py[cod]
